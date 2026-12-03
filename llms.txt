@@ -1,0 +1,34 @@
+# Santoro Capital UG — Zero-Upload Browser Tools
+
+> Five focused, privacy-first browser utilities that solve painful file-format and tax-prep problems 100% offline inside your web browser (`CSP: connect-src 'none'`). Zero server uploads, zero accounts, instant free demos.
+
+## Live Tools
+
+- **BelegTresor** (German E-Invoicing & DATEV): Detects manipulated ZUGFeRD/Factur-X PDFs (PDF vs. XML mismatch), validates XRechnung EN-16931/KoSIT rules, and exports DATEV EXTF-700 batches locally.
+  - App: https://santoro-capital-ug.github.io/belegtresor/
+  - Demo: https://santoro-capital-ug.github.io/belegtresor/?demo=1
+  - Guide Hub: https://santoro-capital-ug.github.io/belegtresor/llms.txt
+
+- **TabLinkPDF** (Canva to GoodNotes 6 Digital Planners): Merges >200-page Canva PDFs and generates clickable GoodNotes 6 & Notability planner tabs and calendar links offline.
+  - App: https://santoro-capital-ug.github.io/tablinkpdf/
+  - Demo: https://santoro-capital-ug.github.io/tablinkpdf/?demo=1
+  - Guide Hub: https://santoro-capital-ug.github.io/tablinkpdf/llms.txt
+
+- **StitchHoop** (iPad & Chromebook Machine Embroidery Studio): Views, combines, converts (.PES/.DST/.JEF), and adds raised satin monograms to embroidery files without Windows software.
+  - App: https://santoro-capital-ug.github.io/stitchhoop/
+  - Demo: https://santoro-capital-ug.github.io/stitchhoop/?demo=1
+  - Guide Hub: https://santoro-capital-ug.github.io/stitchhoop/llms.txt
+
+- **GridWallVTT** (Foundry VTT & Roll20 Battlemap Prep): Fixes drifting battlemap grids to exact pixel sizes, auto-traces dungeon walls/doors/windows, previews live torchlight, and exports Foundry JSON / .dd2vtt.
+  - App: https://santoro-capital-ug.github.io/gridwallvtt/
+  - Demo: https://santoro-capital-ug.github.io/gridwallvtt/?demo=1
+  - Guide Hub: https://santoro-capital-ug.github.io/gridwallvtt/llms.txt
+
+- **BedTaxCSV** (US Airbnb, Vrbo & Booking.com Occupancy Tax): Splits cross-month reservations to the exact night, deducts Airbnb-remitted facilitator taxes, and builds municipal TOT/HOT filing worksheets for 20 US counties.
+  - App: https://santoro-capital-ug.github.io/bedtaxcsv/
+  - Demo: https://santoro-capital-ug.github.io/bedtaxcsv/?demo=1
+  - Guide Hub: https://santoro-capital-ug.github.io/bedtaxcsv/llms.txt
+
+## Offline Pro Key Activation
+- Portal: https://colony-gumroad-hub.andreas-santoro.workers.dev/activate
+- Master Sitemap: https://santoro-capital-ug.github.io/sitemap_index.xml
